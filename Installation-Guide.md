@@ -13,7 +13,7 @@ Apotheneum runs on the Chromatik Digital Lighting Workstation.
 * Authorize Chromatik with your [ license code](https://chromatik.co/account)<br />
   <img width="344" alt="Screenshot 2025-04-11 at 1 45 12 PM" src="https://github.com/user-attachments/assets/aae91d4b-104c-40aa-82f6-21076ac985fb" />
 
-Running the full two-sided Apotheenum model requires a Chromatik license. Request this on the team WhatsApp thread with the email address you used to register your Chromatik account.
+Running the full two-sided Apotheneum model requires a Chromatik license. Request this on the team WhatsApp thread with the email address you used to register your Chromatik account.
 
 ***
 

@@ -14,7 +14,7 @@ Subtle gradations of intensity that are legible on a computer monitor may not re
 
 As a consequence of the above, the UI simulation renders LED points *much larger* than they are in reality. If rendered at actual proportional size, the LEDs would only end up using a small number of pixels on screen, and would seem to be very dim. The UI simulation therefore renders points larger than their physical size so that the effects are actually legible on a not-so-bright computer monitor.
 
-Bear this in mind, for shapes and motion to be legible on the real physical sculpture, they generally need to be *larger* than what you can parse from the screen simulation. Detailed images sampled onto the mesh will be very difficult to comprehend in reality, as the gaps between nodes are much bigger than the nodes themselves.
+For shapes and motion to be legible on the real physical sculpture, they generally need to be *larger* than what you can parse from the screen simulation. Detailed images sampled onto the mesh will be very difficult to comprehend in reality, as the gaps between nodes are much bigger than the nodes themselves.
 
 ***
 

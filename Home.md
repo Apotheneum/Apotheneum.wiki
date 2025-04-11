@@ -1,5 +1,5 @@
 - [Manifesto](#-manifesto)
-- Installation Guide
+- [Installation Guide](Installation-Guide)
 
 ***
 

@@ -1,4 +1,4 @@
-- [Manifesto](#manifesto)
+- [Manifesto](#-manifesto)
 - Installation Guide
 
 ***

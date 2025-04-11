@@ -24,4 +24,4 @@ In physical reality, Apotheneum is 40 feet tall. Your computer monitor is about 
 
 Imagine thousands of vehicle headlights blinking/moving past you at 30 miles per hour from a short viewing distance. This can be stimulating and interesting, but it is rapidly overwhelming. Animated shapes moving at this speed are often impossible to visually parse. Broad shapes will only generally be comprehensible when viewed from a more significant distance with the animation running.
 
-General rule of thumb: animate significantly more slowly than you think you need to. Consider observing the physical playa speed limit of ~5mph! This means an animation should take >5 secs to develop across the sculpture.
+General rule of thumb: animate significantly more slowly than you think you need to. Consider observing the physical playa speed limit of ~5mph! This means an animation should generally take at least 5 seconds or more to develop across the full sculpture.

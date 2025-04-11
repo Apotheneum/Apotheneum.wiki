@@ -1,13 +1,11 @@
-## APOTHENEUM
-
 - [Manifesto](#manifesto)
 - Installation Guide
 
 ***
 
-### Manifesto
+# ⧇ Manifesto
 
-#### A Call to Artists from the Edge of the Seen and Unseen
+### A Call to Artists from the Edge of the Seen and Unseen
 
 > Light is not so much something that reveals, as it is itself the revelation.
 > 

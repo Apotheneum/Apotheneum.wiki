@@ -8,7 +8,7 @@
 
 Apotheneum runs on the Chromatik Digital Lighting Workstation.
 
-* Download the [Chromatik preview release for macOS](https://github.com/heronarts/Chromatik/releases/download/1.0.1-SNAPSHOT-2025-04-17/Chromatik-1.0.1-SNAPSHOT-MacOS-Apple-Silicon.zip)
+* Download the [Chromatik preview release for macOS](https://github.com/heronarts/Chromatik/releases/download/1.0.1-SNAPSHOT-2025-04-24/Chromatik-1.0.1-SNAPSHOT-MacOS-Apple-Silicon.zip)
 * Register a [Chromatik account](https://chromatik.co/login)
 * Authorize Chromatik with your [ license code](https://chromatik.co/account)<br />
   <img width="344" alt="Screenshot 2025-04-11 at 1 45 12 PM" src="https://github.com/user-attachments/assets/aae91d4b-104c-40aa-82f6-21076ac985fb" />

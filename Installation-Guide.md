@@ -8,9 +8,8 @@
 
 Apotheneum runs on the Chromatik Digital Lighting Workstation.
 
-* Download the latest [Chromatik pre-release](https://github.com/heronarts/Chromatik/releases/tag/1.1.1-SNAPSHOT-2025-06-27)
-  * [MacOS Build](https://github.com/heronarts/Chromatik/releases/download/1.1.1-SNAPSHOT-2025-06-27/Chromatik-1.1.1-SNAPSHOT-MacOS-Apple-Silicon.zip)
-  * [Windows Build](https://github.com/heronarts/Chromatik/releases/download/1.1.1-SNAPSHOT-2025-06-11/Chromatik-1.1.1-SNAPSHOT-Win64-Installer.msi)
+* Download the latest [Chromatik pre-release](https://github.com/heronarts/Chromatik/releases/tag/1.1.1-SNAPSHOT-2025-07-14)
+  * [MacOS Build](https://github.com/heronarts/Chromatik/releases/download/1.1.1-SNAPSHOT-2025-07-14/Chromatik-1.1.1-SNAPSHOT-MacOS-Apple-Silicon.zip)
 * Register a [Chromatik account](https://chromatik.co/login)
 * Authorize Chromatik with your [ license code](https://chromatik.co/account)<br />
   <img width="344" alt="Screenshot 2025-04-11 at 1 45 12 PM" src="https://github.com/user-attachments/assets/aae91d4b-104c-40aa-82f6-21076ac985fb" />
@@ -21,7 +20,7 @@ Running the full two-sided Apotheneum model requires a Chromatik license. Reques
 
 ## Installing the Apotheneum Package
 
-* Download the latest [Apotheneum release](https://github.com/Apotheneum/Apotheneum/releases/download/2025.06.27/apotheneum-0.0.1-SNAPSHOT.jar)
+* Download the latest [Apotheneum release](https://github.com/Apotheneum/Apotheneum/releases/download/2025.07.14/apotheneum-0.0.1-SNAPSHOT.jar)
 * Open Chromatik, drag-and-drop the Apotheneum file `apotheneum-0.0.1-SNAPSHOT.jar` onto the application window
 * From Chromatik, open the example project file `~/Chromatik/Projects/Apotheneum/Apotheneum.lxp`
 

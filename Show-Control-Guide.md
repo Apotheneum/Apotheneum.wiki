@@ -41,6 +41,10 @@ The script requires permissions in order to send keystrokes to running applicati
 
 ## Launching Content from Vezér
 
+Vezér outputs to Chromatik on port 3030 and Ableton on port 6060.
+
+<img width="732" height="566" alt="Screenshot 2025-07-21 at 3 41 26 PM" src="https://github.com/user-attachments/assets/dc78ca6b-62b3-44fa-a499-c6e8eaca837f" />
+
 ### Opening a Chromatik Project
 
 From Vezér, the Chromatik project can be changed by sending `/apotheneum/openProject` with a single string argument giving the path of the Chromatik `.lxp` project (do not include the `~/Chromatik/Projects/` prefix here)
@@ -60,3 +64,11 @@ Note that this will quit Ableton and re-launch with the new set. Depending upon 
 To ensure a smooth transition, the `WaitingRoom` Chromatik project should be loaded first, before the Ableton set. Give the Ableton set time to completely load in the background, then load the corresponding Chromatik project and start playback a minute or two later.
 
 <img width="988" height="569" alt="Screenshot 2025-07-21 at 3 31 21 PM" src="https://github.com/user-attachments/assets/ead87fa2-a7ba-4db4-bad6-2e84702cf504" />
+
+### Starting + Stopping Ableton Playback
+
+OSC messages can be sent to the Ableton show control device on port 6060 to start playback from the beginning of the file with `/start` and `/stop` to halt playback.
+
+<img width="658" height="126" alt="Screenshot 2025-07-21 at 3 40 37 PM" src="https://github.com/user-attachments/assets/759272d0-11db-4d15-96bb-6599a9334d8b" />
+
+

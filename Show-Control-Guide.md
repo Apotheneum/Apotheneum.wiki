@@ -59,4 +59,4 @@ Note that this will quit Ableton and re-launch with the new set. Depending upon 
 
 To ensure a smooth transition, the `WaitingRoom` Chromatik project should be loaded first, before the Ableton set. Give the Ableton set time to completely load in the background, then load the corresponding Chromatik project and start playback a minute or two later.
 
-<img width="863" height="582" alt="Screenshot 2025-07-21 at 3 02 46 PM" src="https://github.com/user-attachments/assets/a8da388d-6a3e-43f3-a1e3-30d9e8f5acfb" />
+<img width="988" height="569" alt="Screenshot 2025-07-21 at 3 31 21 PM" src="https://github.com/user-attachments/assets/ead87fa2-a7ba-4db4-bad6-2e84702cf504" />

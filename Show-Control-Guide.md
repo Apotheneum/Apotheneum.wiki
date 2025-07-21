@@ -43,11 +43,11 @@ The script requires permissions in order to send keystrokes to running applicati
 
 ### Opening a Chromatik Project
 
-From Vezér, the Chromatik project can be changed by sending `/lx/openProject` with a single string argument giving the path of the Chromatik `.lxp` project (do not include the `~/Chromatik/Projects/` prefix here)
+From Vezér, the Chromatik project can be changed by sending `/apotheneum/openProject` with a single string argument giving the path of the Chromatik `.lxp` project (do not include the `~/Chromatik/Projects/` prefix here)
 
-<img width="557" height="127" alt="Screenshot 2025-07-21 at 2 59 17 PM" src="https://github.com/user-attachments/assets/c84b2ffa-4e3c-4a69-9dc9-712a5b92ff31" />
+<img width="560" height="132" alt="Screenshot 2025-07-21 at 3 29 04 PM" src="https://github.com/user-attachments/assets/c9dae279-4f71-4a5f-8122-069c7f4720c1" />
 
-Note: When editing the OSC flag in Vezér, put the String argument in quotes and braces, e.g. `/lx/openProject <"Apotheneum/mcslee/WaitingRoom.lxp">`
+Note: When editing the OSC flag in Vezér, put the String argument in quotes and braces, e.g. `/apotheneum/openProject <"Apotheneum/mcslee/WaitingRoom.lxp">`
 
 ### Opening an Ableton Set
 

@@ -1,6 +1,7 @@
 - [Manifesto](#manifesto)
 - [Installation Guide](Installation-Guide)
 - [Simulation Principles](Simulation-Principles)
+- [Show Control Guide](Show-Control-Guide)
 
 ***
 

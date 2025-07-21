@@ -1,6 +1,5 @@
 * [Installing Chromatik](#installing-chromatik)
 * [Installing the Apotheneum Package](#installing-the-apotheneum-package)
-* [Configuring the Model](#configuring-the-model)
 
 ***
 
@@ -45,19 +44,3 @@ Save your own copy of this file using the `Save As` icon to the right of the pro
 The application window appears as follows.
 
 ![Screenshot 2025-04-11 at 2 01 11 PM](https://github.com/user-attachments/assets/32d00853-03be-4af3-808d-22bc52838517)
-
-***
-
-## Configuring the Model
-
-Toggles are available to configure the behavior of the Apotheneum model in the Chromatik rendering environment. These are available on the `MODEL` tab of Chromatik's left pane in the `INSPECTOR` section beneath `FIXTURES`.
-
-The most crucial controls are indicated below:
-
-- `Interior` &mdash; toggles whether the dual-sided interior LEDs are rendered independent of the exterior faces
-- `Mesh UI` &mdash; toggles a net mesh is rendered in the UI, which helps obfuscate the interior surfaces from exterior view
-
-The geometry parameters should not require modification.
-
-<img width="200" alt="Screenshot 2025-04-11 at 2 06 26 PM" src="https://github.com/user-attachments/assets/3e056c43-c9b9-4c0b-ada3-ec89c77224ec" />
-

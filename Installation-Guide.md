@@ -18,7 +18,7 @@ Running the full two-sided Apotheneum model requires a Chromatik developer licen
 
 ## Installing the Apotheneum Package
 
-* Download the latest [Apotheneum package](https://github.com/Apotheneum/Apotheneum/releases/download/2025.08.21/apotheneum-0.0.1-SNAPSHOT.jar)
+* Download the latest [Apotheneum package](https://github.com/Apotheneum/Apotheneum/releases/download/2026.03.02/apotheneum-0.0.1-SNAPSHOT.jar)
 * Open Chromatik, drag-and-drop the Apotheneum file `apotheneum-0.0.1-SNAPSHOT.jar` onto the application window
 * From Chromatik, open the example project file `~/Chromatik/Projects/Apotheneum/Apotheneum.lxp`
 
